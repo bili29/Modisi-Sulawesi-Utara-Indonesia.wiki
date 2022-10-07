@@ -1,0 +1,2 @@
+Welcome to the Modisi, Indonesia
+<iframe width="425" height="350" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://www.openstreetmap.org/export/embed.html?bbox=124.42973613739015%2C0.4473879173341906%2C124.44518566131592%2C0.45399667587958364&amp;layer=mapnik" style="border: 1px solid black"></iframe><br/><small><a href="https://www.openstreetmap.org/#map=15/0.4507/124.4375">Lihat peta lebih besar</a></small>
